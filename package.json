@@ -32,12 +32,12 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/ai-workspace-lab/dsh-connectors.git"
+    "url": "git+https://github.com/shipyard-products/dsh-connectors.git"
   },
   "bugs": {
-    "url": "https://github.com/ai-workspace-lab/dsh-connectors/issues"
+    "url": "https://github.com/shipyard-products/dsh-connectors/issues"
   },
-  "homepage": "https://github.com/ai-workspace-lab/dsh-connectors#readme",
+  "homepage": "https://github.com/shipyard-products/dsh-connectors",
   "dsh": {
     "bundle": {
       "patch": "./cordis.patch.yml"
